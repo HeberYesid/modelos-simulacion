@@ -1,10 +1,13 @@
-# Boquitas
+# Boquitas · Ice cream shop simulation
 
-Local academic discrete-event simulation of an ice cream shop. The Python backend runs scenarios and experiments; the TypeScript web interface displays results and trace-driven 3D replay. The application preloads both measured visits and editable exploratory scenarios with explicit assumptions. Software verification does not establish calibration or empirical validation.
+What happens to the queue when preparation stops? This discrete-event simulation connects Python experiments to a 3D replay driven by the same event trace.
+
+[Event engine](src/boquitas/engine.py) · [Scenario experiments](src/boquitas/experiments.py)
+
+For a guided walkthrough, use the [Spanish quick guide](docs/user/guia-de-uso.md). Compare waiting times under the same demand assumptions. Verification of the software does not establish empirical validity.
 
 ## Start here
 
-- [Public application with synthetic examples](https://boquitas-simulacion.onrender.com)
 - [Spanish quick guide](docs/user/guia-de-uso.md)
 - [Spanish user manual](docs/user/MANUAL_USUARIO.md)
 - [Technical guide: installation, startup and verification](docs/technical/technical-guide.md)
@@ -38,16 +41,16 @@ The launcher serves the application at <http://127.0.0.1:8000>. Stop it with Ctr
 | Location | Responsibility |
 | --- | --- |
 | `src/boquitas/` | Python simulation, observations, experiments, metrics, exports and API |
-| `tests/` | Python tests and fixtures |
-| `web/` | Browser interface, 3D replay, contracts, frontend tests and build configuration |
-| `scripts/` | Contract export and empirical-readiness utilities |
+| [tests](tests/) | Python tests and fixtures |
+| [web](web/) | Browser interface, 3D replay, contracts, frontend tests and build configuration |
+| [scripts](scripts/) | Contract export and empirical-readiness utilities |
 | `docs/user/` | Spanish user guides |
 | `docs/technical/` | Technical operation and verification commands |
 | `docs/academic/` | Academic document and its provenance/verification records |
 | `docs/field-kit/` | Measurement templates and existing-visit evidence |
 | `docs/verification/` | Navigation to preserved acceptance/review evidence and organization record |
-| `openspec/` | Requirements, designs, tasks and historical change evidence |
-| `plans/` | Proposals, descriptive comparisons and supporting evidence |
+| [openspec](openspec/) | Requirements, designs, tasks and historical change evidence |
+| [plans](plans/) | Proposals, descriptive comparisons and supporting evidence |
 | `.tmp/` | Ignored scratch space for future disposable local output |
 | `AGENTS.md` | Project working instructions |
 | `pyproject.toml`, `uv.lock`, `.python-version` | Python configuration and dependency resolution |
